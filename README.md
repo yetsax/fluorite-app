@@ -2,7 +2,7 @@
 
 **A study notebook that turns lecture PDFs into notes, flashcards and quizzes.**
 
-![Fluorite start screen with the PDF upload](assets/home.jpg)
+![Illustration: a lecture page becomes a summary, a flashcard and a quiz](assets/cover.jpg)
 
 Lecture slides, notes and flashcards usually live in three different apps. Fluorite keeps them together: open a lecture PDF, write on it, ask about a page you don't understand, and turn it into cards.
 
@@ -14,6 +14,10 @@ Lecture slides, notes and flashcards usually live in three different apps. Fluor
 - **Ask about a page.** Explain, summarise, create cards, quiz, or exam mode.
 - **Review.** Flashcards sorted into folders and decks.
 - **Work offline.** Installable as a web app; changes made offline are kept on the device and sent later.
+
+![Fluorite start screen with the PDF upload](assets/home.jpg)
+
+<sub>The start screen. The cover above is an illustration; the interface is currently in Turkish.</sub>
 
 ![Flashcard decks](assets/cards.jpg)
 
